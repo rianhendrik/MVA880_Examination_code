@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_knn_mode_clustering",
+  "source_file": "Question 1 code/q1_knn_density_and_mode_seeking_clustering.sas",
+  "source_blob_sha": "6442e91331d7fbc470dc0a72e312fa54d4574e61",
+  "source_commit": "b3552036a4f9305b7f73a269100a6594fd43db0e",
+  "notes": "Custom PROC IML k-nearest-neighbour density estimate + gradient-ascent mode-seeking clustering on a 1-D sample; original reads sasuser.exam_dist (exam-supplied), we substitute the same seeded synthetic 3-component mixture used in t001 (means ~10/20/32). k reduced from 30 to 15 to match the smaller 60-row sample; algorithm logic unchanged."
+}

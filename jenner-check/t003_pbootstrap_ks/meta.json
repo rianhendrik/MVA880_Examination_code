@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_pbootstrap_ks",
+  "source_file": "Question 1 code/q1_pbootstrap_ks_critval_gmm.sas",
+  "source_blob_sha": "f62d43059bf8cb8f3e72b246ae14a78948b55dae",
+  "source_commit": "b3552036a4f9305b7f73a269100a6594fd43db0e",
+  "notes": "Parametric bootstrap Kolmogorov-Smirnov critical-value CI, refitting the same custom PROC IML k-means+EM module on each bootstrap replicate. Fully self-contained (generates its own data via rand()), so no dataset substitution needed. Reduced bootstrap replicate count (10000 -> 50) and per-replicate sample size (200 -> 60) for a fast bundle run; seeded with CALL RANDSEED for reproducibility. One variable renamed solution -> em_sol (mechanical, same underlying naming-collision issue as t001/t002)."
+}

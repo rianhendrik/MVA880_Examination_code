@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_kmedoids",
+  "source_file": "Question 2 code/q2_kmedoids.sas",
+  "source_blob_sha": "720404be4bcffd72e09ffccd60e5d507bba72f19",
+  "source_commit": "b3552036a4f9305b7f73a269100a6594fd43db0e",
+  "notes": "Custom PROC IML k-medoids clustering (kmedoids_clus module, including the SetDiag helper module) on a low-dimensional score matrix. Original reads sasuser.exam_scores (PCA-reduced 16x16 digit-image scores, exam-supplied) plus sasuser.exam_digits for a closing heatmap of average cluster pixel intensity; we substitute a small synthetic 2-group, 3-component score matrix for exam_scores and drop the closing heatmap block (visualization only, exercises no additional clustering logic, and depends on the 256-column raw digit images we do not have a source for). kmedoids_clus/SetDiag logic unchanged from the original."
+}
