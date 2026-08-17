@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T19:45:59.057261+00:00",
+  "_captured_run_id": "r_00ba19e1604f4578a1c22c5791bbe02d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote exam_scores (10 rows, 3 columns).",
+    "NOTE: PROC IML"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

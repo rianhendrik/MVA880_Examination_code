@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T19:42:42.474967+00:00",
+  "_captured_run_id": "r_0c9d0cb704dd4bac8c3c0af51227ee3f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote exam_dist (60 rows, 1 columns).",
+    "NOTE: PROC IML"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

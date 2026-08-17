@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_gmm_em",
+  "source_file": "Question 1 code/q1_gmm_em_code.sas",
+  "source_blob_sha": "8a424adf2b70c54986681c8c9cda74196bf38c57",
+  "source_commit": "b3552036a4f9305b7f73a269100a6594fd43db0e",
+  "notes": "Custom PROC IML k-means (as EM initializer) + Gaussian-mixture EM fit to a 1-D sample believed 3-component; original reads sasuser.exam_dist (exam-supplied), we substitute a synthetic 3-component mixture (means ~10/20/32) via a seeded DATA step of the same shape (single numeric column). One variable renamed solution -> clus_sol (mechanical; see set/ regression test for the underlying Jenner parser bug triggered by a matrix literally named 'solution')."
+}
